@@ -1,0 +1,1 @@
+Vítejte do návodu k poznávačkám!
