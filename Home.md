@@ -8,6 +8,7 @@ Pokud máte nějakou specifickou otázku, můžete se zeptat [zde](https://githu
 
 *in progress*
 
-Psaní "poznávaček" na základních i středních škol je vcelku běžná záležitost. Naučit se a poznat různé rostliny a živočichy, to zní jednoduše, v momentě, co se ale jejich počet pohybuje v řádu desítek až stovek už je ale třeba přípravě věnovat nějaký čas. 
-V naší třídě se většinou našel nějaký obětavý spolužák, který obrázky organismů 
+Psaní "poznávaček" na základních i středních školách je vcelku běžná záležitost. Naučit se a poznat různé rostliny a živočichy, to zní jednoduše, v momentě, co se ale jejich počet pohybuje v řádu desítek až stovek už je ale třeba přípravě věnovat nějaký čas. 
+V naší třídě se většinou našel nějaký obětavý spolužák, který z obrázků organismů, které jsme měli umět poznat, vytvořil prezentaci, díky které jsme se mohli učit. Problém byl, že jsme se spíše než rostliny a živočichy naučili konkrétní obrázky a u jiných měli problém. Řešením bylo najít více obrázků daného organismu, obětavý spolužák byl ale v takovém případě zavalen prací na několik hodin. A tak jsme vymysleli ještě jeden způsob.
 Webová aplikace na poznávání organismů nabízí tři funkce - přidávání nových obrázků, procházení již přidaných obrázků a testování.
+Přidávat obrázky může každý, a práce s hledáním obrázků se tak rozdělí mezi více lidí.
