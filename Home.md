@@ -14,4 +14,5 @@ V naší třídě se většinou našel nějaký obětavý spolužák, který z o
 
 Webová aplikace na poznávání organismů nabízí tři funkce - přidávání nových obrázků, procházení již přidaných obrázků a testování.
 
-Přidávat obrázky může každý, a práce s hledáním obrázků se tak rozdělí mezi více lidí.
+Přidávat obrázky může každý, a práce s hledáním obrázků se tak rozdělí mezi více lidí. Stačí zvolit požadovaný organismus ze seznamu a kliknutím na jedno tlačítko vyhledat obrázky, z nich pak nějaký vybrat a odkaz na něj zkopírovat do textového pole.
+
