@@ -17,5 +17,15 @@ V naší třídě se většinou našel nějaký obětavý spolužák, který z o
 
 Webová aplikace na poznávání organismů nabízí tři funkce - přidávání nových obrázků, procházení již přidaných obrázků a testování.
 
-Přidávat obrázky může každý, a práce s hledáním obrázků se tak rozdělí mezi více lidí. Stačí zvolit požadovaný organismus ze seznamu a kliknutím na jedno tlačítko vyhledat obrázky, z nich pak nějaký vybrat a odkaz na něj zkopírovat do textového pole.
+#### Přidávání obrázků
+
+Přidávat obrázky může každý, a práce s hledáním obrázků se tak rozdělí mezi více lidí. Stačí zvolit požadovaný organismus ze seznamu a kliknutím na jedno tlačítko vyhledat obrázky, z nich pak nějaký vybrat a odkaz na něj zkopírovat do textového pole. Poté uvidíte náhled obrázku a můžete potvrdit jeho uložení.
+
+#### Učení se
+
+Pokud si chcete obrázky pouze procházet, využijete druhou možnost. Můžete si vybrat organismus, který vás zajímá, a zobrazit si všechny dostupné fotky s ním. Pro jednodušší ovládání lze používat i klávesy WASD.
+
+#### Testování
+
+Zde můžete zjistit, jak dobře dokážete organismy poznat. Aplikace generuje náhodné fotky organismů, vy zadáte název do textového pole a uvidíte, jestli jste poznali dobře, nebo ne.
 
