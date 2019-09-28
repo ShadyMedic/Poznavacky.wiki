@@ -7,10 +7,13 @@ Také si můžete přehrát [toto video](https://www.youtube.com/watch?v=WkyOrOa
 Pokud máte nějakou specifickou otázku, můžete se zeptat [zde](https://github.com/HonzaSTECH/Poznavacky/issues/new/choose).
 
 *in progress*
+## Jak projekt vznikl?
 
 Psaní "poznávaček" na základních i středních školách je vcelku běžná záležitost. Naučit se a poznat různé rostliny a živočichy, to zní jednoduše, v momentě, co se ale jejich počet pohybuje v řádu desítek až stovek už je ale třeba přípravě věnovat nějaký čas. 
 
 V naší třídě se většinou našel nějaký obětavý spolužák, který z obrázků organismů, které jsme měli umět poznat, vytvořil prezentaci, díky které jsme se mohli učit. Problém byl, že jsme se spíše než rostliny a živočichy naučili konkrétní obrázky a u jiných měli problém. Řešením bylo najít více obrázků daného organismu, obětavý spolužák byl ale v takovém případě zavalen prací na několik hodin. A tak jsme vymysleli ještě jeden způsob.
+
+## Funkce
 
 Webová aplikace na poznávání organismů nabízí tři funkce - přidávání nových obrázků, procházení již přidaných obrázků a testování.
 
