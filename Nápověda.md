@@ -1,8 +1,14 @@
-## Jak projekt vznikl?
+## Vznik projektu
 
 Psaní "poznávaček" na základních i středních školách je vcelku běžná záležitost. Naučit se a poznat různé rostliny a živočichy, to zní jednoduše, v momentě, co se ale jejich počet pohybuje v řádu desítek až stovek už je ale třeba přípravě věnovat nějaký čas. 
 
 V naší třídě se většinou našel nějaký obětavý spolužák, který z obrázků organismů, které jsme měli umět poznat, vytvořil prezentaci, díky které jsme se mohli učit. Problém byl, že jsme se spíše než rostliny a živočichy naučili konkrétní obrázky a u jiných měli problém. Řešením bylo najít více obrázků daného organismu, obětavý spolužák byl ale v takovém případě zavalen prací na několik hodin. A tak jsme vymysleli ještě jeden způsob.
+
+## Uživatelský účet
+
+Když webovou aplikaci *Poznávačky* otevřete poprvé, budete se muset zaregistrovat. Poté už se se svým jménem a heslem můžete přihlašovat, kdykoliv se vám zachce. 
+
+Pokud si budete chtít změnit jméno, heslo nebo e-mail, je to možné pod záložkou *Nástavení účtu*  
 
 ## Funkce
 
