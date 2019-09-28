@@ -1,4 +1,3 @@
-# Česky
 ## Jak projekt vznikl?
 
 Psaní "poznávaček" na základních i středních školách je vcelku běžná záležitost. Naučit se a poznat různé rostliny a živočichy, to zní jednoduše, v momentě, co se ale jejich počet pohybuje v řádu desítek až stovek už je ale třeba přípravě věnovat nějaký čas. 
