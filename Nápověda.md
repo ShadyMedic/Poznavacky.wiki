@@ -26,3 +26,7 @@ Pokud si chcete obrázky pouze procházet, využijete druhou možnost. Můžete 
 
 Zde můžete zjistit, jak dobře dokážete organismy poznat. Aplikace generuje náhodné fotky organismů, vy zadáte název do textového pole a uvidíte, jestli jste poznali dobře, nebo ne.
 
+## Vaše návrhy
+
+Máte návrh na zlepšení? Může jít o nahlášení chyby, nápad na novou funkci nebo se jen chcete na něco zeptat. Stačí přejít pod záložku *Issues* (https://github.com/HonzaSTECH/Poznavacky/issues/new/choose) nebo na webových stránkách kliknout na *Potřebujete pomoct?*.
+
