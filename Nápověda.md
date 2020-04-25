@@ -8,7 +8,7 @@ V naší třídě se většinou našel nějaký obětavý spolužák, který z o
 
 Když webovou aplikaci *Poznávačky* otevřete poprvé, budete se muset zaregistrovat. Poté už se se svým jménem a heslem můžete přihlašovat, kdykoliv se vám zachce. 
 
-Pokud si budete chtít změnit jméno, heslo nebo e-mail, je to možné pod záložkou *Nástavení účtu*. Tam také uvidíte svůj status, počet vámi přidaných obrázků, uhodnutých obrázků a karmu, kterou můžete obdržet za kroky vedoucí ke zlepšení služby.  
+Pokud si budete chtít změnit jméno, heslo nebo e-mail, je to možné pod záložkou *Nastavení účtu*. Tam také uvidíte svůj status, počet vámi přidaných obrázků, uhodnutých obrázků a karmu, kterou můžete obdržet za kroky vedoucí ke zlepšení služby.  
 
 ## Funkce
 
