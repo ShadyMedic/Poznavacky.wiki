@@ -21,6 +21,7 @@ Stránka menu má tři úrovně: _třídy_, _poznávačky_ a _části_.
 Pokud se v poznávačce nachází alespoň jedna přírodnina, je vám zpřístupněna funkce přidat do dané poznávačky obrázky. Nejprve si musíte zvolit přírodninu, k níž chcete obrázek přidat. V závorkách za názvem přírodniny můžete vidět, kolik je u dané přírodniny už přidáno obrázků. Po zvolení přírodniny se vám zobrazí textové pole na vložení url adresy zvolené přírodniny. Pro rychlejší nalezení obrázku ho můžete vyhledat kliknutím na jedno ze dvou tlačítek:
 * _Vyhledat na DuckDuckGo_: DuckDuckGo je vyhledávač, který klade důraz na soukromí uživatelů. Při využití tohoto vyhledávače stačí u vybraného obrázku kliknout na možnost _Zobrazit soubor_ a zkopírovat url adresu karty zobrazující samotný obrázek, která se vám otevře.
 * _Vyhledat na Google_: Google je vyhledávač, který sice soukromí uživatelů tolik neřeší, zato jsou jeho vyhledávací algoritmy jednoduše lepší. Při využití tohoto vyhledávače musíte na vybraný obrázek kliknout pravým tlačítkem myši a zvolit možnost _Otevřít obrázek na nové kartě_. Dále zkopírujete url adresu nově otevřené karty zobrazující samotný obrázek.
+
 Po zadání url adresy a jejím potvrzení se vám zobrazí náhled zvoleného obrázku. Pokud jste s obrázkem spokojeni, kliknutím na tlačítko _Přidat obrázek_ ho uložíte.
 
 ## Učit se
