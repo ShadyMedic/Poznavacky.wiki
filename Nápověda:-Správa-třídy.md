@@ -10,4 +10,34 @@ Po vytvoření třídy má její správce přístup na příslušnou stránku _S
 * Stav třídy: Třídu můžete nastavit jako _veřejnou_, _soukromou_ nebo _uzamčenou_. Veřejná třída bude přístupná všem uživatelům využívajícím aplikaci, soukromá třída bude přístupná uživatelům, kteří se do ní připojí pomocí čtyřmístného číselného kódu, který zvolíte, a uzamčená třída bude přístupná uživatelům, kterým pošlete pozvánku, kterou potvrdí.
 
 Pokud není třída nastavena jako veřejná, můžete spravovat její členy kliknutím na tlačítko _Spravovat členy třídy_. U každé třídy můžete spravovat v ní se nacházející poznávačky kliknutím na tlačítko _Spravovat poznávačky_ a přírodniny kliknutím na tlačítko _Spravovat přírodniny_.
+
 Třídu můžete kdykoliv smazat. Nezapomeňte, že tato akce je nevratná.
+
+## Správa členů třídy
+Pokud je třída nastavena jako soukromá nebo uzamčená, můžete zde vidět uživatele, kteří se v třídě nacházejí. Každého uživatele kromě sebe můžete ze třídy odstranit.
+
+## Správa přírodnin
+Na této stránce můžete spravovat všechny přírodniny, které se ve třídě nachází. U každé přírodniny vidíte, kolikrát je použita a kolik je k ní přiřazeno obrázků. Přírodniny můžete přejmenovávat a odebírat.
+* Nahrané obrázky jsou pevně svázány s jednotlivými přírodninami. Odstraněním přírodniny dojde i k odstranění všech obrázků, které k ní byly přidány.
+* Odstraněním přírodniny, která je přiřazená do alespoň jedné poznávačky, ji odeberete i ze všech poznávaček a jejich částí.
+* Přejmenováním přírodniny dojde k aktualizaci názvu ve všech poznávačkách, ve kterých se přírodnina vyskytuje.
+* Nové přírodniny jsou přidávány automaticky při tvorbě nebo úpravě poznávaček.
+
+## Správa poznávaček
+Na této stránce můžete vidět všechny poznávačky, které se ve třídě nacházejí. U každé vidíte, kolik má částí, a můžete spravovat hlášení, která se jí týkají, upravovat její obsah a nebo ji odstranit.
+
+## Správa hlášení
+Na této stránce vidíte všechna nahlášení obrázků z dané poznávačky. U každého nahlášení vidíte název přírodniny, k níž nahlášený obrázek patří, url nahlášeného obrázku, důvod nahlášení a dodatečné informace k němu a počet, kolikrát byl daný obrázek z daného důvodu nahlášen. Pro nahlášení můžou být následující důvody:
+* Obrázek se nezobrazuje správně
+* Obrázek se načítá příliš dlouho
+* Obrázek zobrazuje nesprávnou přírodninu
+* Obrázek obsahuje název přírodniny
+* Obrázek má příliš špatné rozlišení
+* Obrázek porušuje autorská práva
+* Jiný důvod
+
+U každého hlášení můžete zvolit některou z následujících akcí:
+* Zobrazit obrázek: Zobrazí nahlášený obrázek, abyste mohli lépe posoudit adekvátnost nahlášení.
+* Upravit údaje obrázku: Dovolí vám přiřadit daný obrázek k jiné přírodnině z dané poznávačky nebo změnit jeho url adresu.
+* Odstranit obrázek: Odstraní obrázek z databáze, aby se už nadále nezobrazoval.
+* Odstranit hlášení: Odstraní hlášení, obrázek se bude dále zobrazovat beze změny.
