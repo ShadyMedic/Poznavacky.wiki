@@ -41,3 +41,11 @@ U každého hlášení můžete zvolit některou z následujících akcí:
 * Upravit údaje obrázku: Dovolí vám přiřadit daný obrázek k jiné přírodnině z dané poznávačky nebo změnit jeho url adresu.
 * Odstranit obrázek: Odstraní obrázek z databáze, aby se už nadále nezobrazoval.
 * Odstranit hlášení: Odstraní hlášení, obrázek se bude dále zobrazovat beze změny.
+
+## Úprava poznávačky
+Na této stránce můžete upravovat zvolenou poznávačku. Můžete přidávat nové části a nové přírodniny a přejmenovat název celé poznávačku, názvy jejích částí a názvy nově přidaných přírodnin. Názvy přírodnin přidaných dříve je nutné upravit na stránce _Správa přírodnin_. Pro úpravu poznávačky platí následující:
+* Název poznávačky musí být jedinečný. Název části musí být jedinečný v rámci dané poznávačky.
+* Odebráním části nebudou smazány žádné přírodniny ani obrázky k nim nahrané. Přírodniny, které jsou do takovýchto částí přiřazeny, zůstanou dostupné a budete je moci později přiřadit do jiných částí a poznávaček.
+* V jedné části se nesmí stejná přírodnina vyskytovat vícekrát. Může se ale vyskytovat vícekrát v různých částech nebo v různých poznávačkách.
+* Pokud do některé části přidáte přírodninu, která už se ve vaší třídě nachází, bude automaticky propojena s již existujícími obrázky, které k ní patří.
+* Pokud při úpravách uděláte chybu (například odeberete část, která obsahuje velké množství přírodnin), můžete poznávačku navrátit do původního stavu aktualizací stránky. Žádné změny nebudou trvale uloženy, dokud nekliknete na tlačítko _Uložit_ v horní části stránky. Nezapomeňte si proto změny, o které nechcete přijít, průběžné ukládat.
