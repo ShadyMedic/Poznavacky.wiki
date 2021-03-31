@@ -71,7 +71,6 @@ Svůj účet můžete kdykoliv smazat. Nezapomeňte, že tato akce je nevratná.
 
 ## Návrh nové funkce, nahlášení chyby aplikace, žádost o pomoc
 
-Napadá-li vás, jak aplikaci vylepšit, ať už novou funkcí, nebo opravou chyby, kterou jste nalezli, nebo si nevíte rady a nenašli jste odpověď ani po pročtení nápovědy, můžete vytvořit otázku (_Issue_) v rámci repozitáře aplikace _Poznávačky_ zde na síti GitHub.
+Napadá vás, jak aplikaci vylepšit, ať už novou funkcí, nebo opravou chyby, kterou jste nalezli? Nebo si nevíte rady a nenašli jste odpověď ani po pročtení nápovědy? Můžete vytvořit otázku (_Issue_) v rámci repozitáře aplikace _Poznávačky_ zde na síti GitHub. Za jakékoli návrhy budeme rádi a na otázky se vám pokusíme co nejrychleji odpovědět.
 
-Z webu _Poznávačky_ můžete být přesměrování kliknutím na tlačítko _Nalezli jste problém?_ v zápatí, z této nápovědy se přesměrujte kliknutím na tlačítko _Issues_ v levé horní části repozitáře a následně kliknutím na tlačítko _New issue_ v pravé části stránky. Zde můžete vybrat šablonu na žádost o pomoc, nahlášení problému nebo návrh nové funkce. Pokud do otázky uvedete svoje jméno v aplikaci a svou aktivitou pomůžete službu vylepšit, bude vám přidána karma.
-
+Z webu _Poznávačky_ můžete být přesměrování kliknutím na tlačítko _Nalezli jste problém?_ v zápatí, z této nápovědy se přesměrujte kliknutím na tlačítko _Issues_ v levé horní části stránky a následně kliknutím na tlačítko _New issue_ v pravé části stránky. Zde můžete vybrat šablonu na žádost o pomoc, nahlášení problému nebo návrh nové funkce. Pokud do otázky uvedete svoje jméno v aplikaci a svou aktivitou pomůžete službu vylepšit, bude vám přidána karma.
