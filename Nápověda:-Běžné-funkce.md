@@ -1,7 +1,7 @@
 ## První přihlášení
 Máme radost, že vás naše aplikace zaujala natolik, že jste se do ní zaregistrovali. 
 
-Po registraci nebo prvním přihlášení se nacházíte na hlavní stránce - _Menu_. Na tuto stránku můžete kdykoliv automaticky přejít kliknutím na tlačítko, které se nachází buď na panelu na levé straně stránky, nebo v její hlavičce - záleží na zařízení, které používáte. Kromě tohoto tlačítka zde najdete i tlačítko, které vás přesměruje do sekce _Správa účtu_, a tlačítko, které vás odhlásí.
+Po registraci nebo prvním přihlášení se nacházíte na hlavní stránce - _Menu_. Na tuto stránku můžete kdykoliv automaticky přejít kliknutím na tlačítko, které se nachází buď na panelu na levé straně stránky, nebo v jejím záhlaví - záleží na zařízení, které používáte. Kromě tohoto tlačítka zde najdete i tlačítko, které vás přesměruje do sekce _Správa účtu_, a tlačítko, které vás odhlásí.
 
 Pokud jste při registraci nevyplnili e-mailovou adresu, doporučujeme vám tak v sekci _Správa účtu_ dodatečně učinit. Samozřejmě to není nutné, ale v případě, že byste zapomněli svoje heslo, budete ho pomocí e-mailu moci obnovit.
 
@@ -28,3 +28,15 @@ Pokud se v poznávačce nachází alespoň jeden obrázek, je vám zpřístupně
 
 ## Vyzkoušet se
 Pokud se v poznávačce nachází alespoň jeden obrázek, je vám zpřístupněna funkce vyzkoušet se. Zde se vám zobrazí obrázek náhodné přírodniny ze zvolené části. Do textového pole následně napíšete název přírodniny a potvrdíte stisknutím tlačítka _Odeslat odpověď_ nebo stisknutím klávesy `Enter`. Odpověď bude uznána jako buď jako správná, správná s překlepem, nebo chybná. Stisknutím tlačítka _Další obrázek_ nebo stisknutím klávesy `Enter` vám bude zobrazen další náhodný obrázek.
+
+## Správa účtu
+Ve sekci _Správa účtu_ můžete vidět a upravovat informace o vašem účtu.
+* ID: ID uživatele je jedinečné a neměnné. Každý nově zaregistrovaný uživatel dostane ID s hodnotou o jedna vyšší, než je hodnota posledního přiřazeného ID - podle jeho hodnoty proto můžete poznat, jako kolikátý uživatel jste se zaregistrovali.
+* Jméno: Jméno, pomocí něhož se přihlašujete. Můžete zažádat o jeho změnu.
+* Heslo: Heslo, pomocí něhož se přihlašujete. Lze ho změnit.
+* E-mail: E-mail, na nějž vám v případě zapomenutí hesla budou poslány instrukce k jeho obnově, případně může být využit i pro komunikaci se správci aplikace. Lze ho změnit.
+* Přidané obrázky: Statistický údaj ukazující, kolik obrázků jste na stránce _Přidat obrázky_ nahráli.
+* Uhodnuté obrázky: Statistický údaj ukazující, kolik obrázků jste na stránce _Vyzkoušet se_ správně uhádli.
+* Karma: Statistický údaj ukazující, jak jste přispěli k vylepšení aplikace. Karmu můžete získat za upozornění na chyby aplikace nebo za zajímavý návrh nové funkce, přičemž obojí lze zadat do formuláře přístupného po kliknutí na _Nalezli jste problém?_ v zápatí stránky.
+* Status: Váš status, podle něhož máte přístup k některým funkcím. Běžní uživatelé mají status _Member_, správci alespoň jedné třídy mají status _Class owner_ a hlavní vývojáři a zároveň správci webu mají status _Administrator_.
+Svůj účet můžete kdykoliv smazat. Nezapomeňte, že tato akce je nevratná.
