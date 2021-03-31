@@ -63,7 +63,7 @@ Ve sekci _Správa účtu_ můžete vidět a upravovat informace o vašem účtu.
 * Heslo: Heslo, pomocí něhož se přihlašujete. Lze ho změnit.
 * E-mail: E-mail, na nějž vám v případě zapomenutí hesla budou poslány instrukce k jeho obnově, případně může být využit i pro komunikaci se správci aplikace. Lze ho změnit.
 * Přidané obrázky: Statistický údaj ukazující, kolik obrázků jste na stránce _Přidat obrázky_ nahráli.
-* Uhodnuté obrázky: Statistický údaj ukazující, kolik obrázků jste na stránce _Vyzkoušet se_ správně poznali.
+* Uhodnuté obrázky: Statistický údaj ukazující, kolik přírodnin jste na stránce _Vyzkoušet se_ správně určili.
 * Karma: Statistický údaj ukazující, jak jste přispěli k vylepšení aplikace. Karmu můžete získat za upozornění na chyby aplikace nebo za zajímavý návrh nové funkce, přičemž obojí lze zadat do formuláře přístupného po kliknutí na _Nalezli jste problém?_ v zápatí stránky.
 * Status: Váš status, podle něhož máte přístup k některým funkcím. Běžní uživatelé mají status _Member_, správci alespoň jedné třídy mají status _Class owner_ a hlavní vývojáři a zároveň správci služby mají status _Administrator_.
 
