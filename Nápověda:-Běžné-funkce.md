@@ -6,7 +6,7 @@ Po registraci nebo prvním přihlášení se nacházíte na hlavní stránce - _
 Pokud jste při registraci nevyplnili e-mailovou adresu, doporučujeme vám tak v sekci _Správa účtu_ dodatečně učinit. Samozřejmě to není nutné, ale v případě, že byste zapomněli svoje heslo, budete ho pomocí e-mailu moci obnovit.
 
 ## Vstup do třídy
-Třída, tedy uskupení uživatelů sdílejících stejnou sadu poznávaček, může mít status _veřejná_, _soukromá_ nebo _uzamčená_. 
+Třída, tedy uskupení uživatelů sdílejících stejnou sadu poznávaček, může mít stav _veřejná_, _soukromá_ nebo _uzamčená_. 
 * Každá třída označená jako _veřejná_ je vám automaticky přístupná, vstup do třídy označené jako _soukromá_ nebo _uzamčená_ vám musí umožnit její správce.
 * Pokud je třída, do níž byste rádi vstoupili, nastavena jako _soukromá_, může vám správce poskytnout čtyřmístný číselný kód, jehož zadáním do příslušného pole na stránce Menu se vám třída zpřístupní. 
 * Pokud je třída, do níž byste rádi vstoupili, nastavena jako _uzamčená_, musí vás do ní správce přidat manuálně posláním pozvánky svázané s vaším jménem, kterou buď přijmete, nebo ne. Po týdnu pozvánka automaticky vyprší.
