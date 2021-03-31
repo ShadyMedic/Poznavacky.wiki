@@ -7,7 +7,7 @@ Pro vytvoření třídy slouží formulář na stránce _Menu_. Do něj stačí 
 Po vytvoření třídy má její správce přístup na příslušnou stránku _Správa třídy_. Zde může vidět a upravovat informace o třídě.
 * ID třídy: ID třídy je jedinečné a neměnné. Každá nově vytvořená třída dostane ID s hodnotou o jedna vyšší, než je hodnota posledního přiřazeného ID třídy - podle jeho hodnoty proto můžete poznat, jako kolikátá byla třída vytvořena.
 * Název třídy: Název, pod jakým je třída viditelná na stránce _Menu_. Můžete zažádat o jeho změnu.
-* Stav třídy: Třídu můžete nastavit jako _veřejnou_, _soukromou_ nebo _uzamčenou_. Veřejná třída bude přístupná všem uživatelům využívajícím aplikaci, soukromá třída bude přístupná uživatelům, kteří se do ní připojí pomocí čtyřmístného číselného kódu, který zvolíte, a uzamčená třída bude přístupná uživatelům, kterým pošlete pozvánku, kterou potvrdí.
+* Stav třídy: Třídu můžete nastavit jako _veřejnou_, _soukromou_ nebo _uzamčenou_. Veřejná třída bude přístupná všem uživatelům využívajícím aplikaci, soukromá třída uživatelům, kteří se do ní připojí pomocí čtyřmístného číselného kódu, který zvolíte, a uzamčená třída pouze uživatelům, kterým pošlete pozvánku.
 
 Pokud není třída nastavena jako veřejná, můžete spravovat její členy kliknutím na tlačítko _Spravovat členy třídy_. U každé třídy můžete spravovat v ní se nacházející poznávačky kliknutím na tlačítko _Spravovat poznávačky_ a přírodniny kliknutím na tlačítko _Spravovat přírodniny_.
 
@@ -27,19 +27,18 @@ Na této stránce můžete spravovat všechny přírodniny, které se ve tříd�
 Na této stránce můžete vidět všechny poznávačky, které se ve třídě nacházejí. U každé vidíte, kolik má částí, a můžete spravovat hlášení, která se jí týkají, upravovat její obsah a nebo ji odstranit.
 
 ## Správa hlášení
-Na této stránce vidíte všechna nahlášení obrázků z dané poznávačky. U každého nahlášení vidíte název přírodniny, k níž nahlášený obrázek patří, url nahlášeného obrázku, důvod nahlášení a dodatečné informace k němu a počet, kolikrát byl daný obrázek z daného důvodu nahlášen. Pro nahlášení můžou být následující důvody:
+Na této stránce vidíte všechna nahlášení obrázků z dané poznávačky. U každého nahlášení vidíte název přírodniny, k níž nahlášený obrázek patří, URL nahlášeného obrázku, důvod nahlášení a dodatečné informace k němu a počet, kolikrát byl daný obrázek z daného důvodu nahlášen. Správci tříd mohou řešit hlášení z následujících důvodů:
 * Obrázek se nezobrazuje správně
 * Obrázek se načítá příliš dlouho
 * Obrázek zobrazuje nesprávnou přírodninu
 * Obrázek obsahuje název přírodniny
 * Obrázek má příliš špatné rozlišení
-* Obrázek porušuje autorská práva
 * Jiný důvod
 
 U každého hlášení můžete zvolit některou z následujících akcí:
 * Zobrazit obrázek: Zobrazí nahlášený obrázek, abyste mohli lépe posoudit adekvátnost nahlášení.
 * Upravit údaje obrázku: Dovolí vám přiřadit daný obrázek k jiné přírodnině z dané poznávačky nebo změnit jeho url adresu.
-* Odstranit obrázek: Odstraní obrázek z databáze, aby se už nadále nezobrazoval.
+* Odstranit obrázek: Odstraní obrázek z databáze, aby se už nadále nezobrazoval (tímto se odeberou i všechna hlášení, která se k danému obrázku vztahují).
 * Odstranit hlášení: Odstraní hlášení, obrázek se bude dále zobrazovat beze změny.
 
 ## Úprava poznávačky
@@ -48,4 +47,4 @@ Na této stránce můžete upravovat zvolenou poznávačku. Můžete přidávat 
 * Odebráním části nebudou smazány žádné přírodniny ani obrázky k nim nahrané. Přírodniny, které jsou do takovýchto částí přiřazeny, zůstanou dostupné a budete je moci později přiřadit do jiných částí a poznávaček.
 * V jedné části se nesmí stejná přírodnina vyskytovat vícekrát. Může se ale vyskytovat vícekrát v různých částech nebo v různých poznávačkách.
 * Pokud do některé části přidáte přírodninu, která už se ve vaší třídě nachází, bude automaticky propojena s již existujícími obrázky, které k ní patří.
-* Pokud při úpravách uděláte chybu (například odeberete část, která obsahuje velké množství přírodnin), můžete poznávačku navrátit do původního stavu aktualizací stránky. Žádné změny nebudou trvale uloženy, dokud nekliknete na tlačítko _Uložit_ v horní části stránky. Nezapomeňte si proto změny, o které nechcete přijít, průběžné ukládat.
+* Pokud při úpravách uděláte chybu (například odeberete část, která obsahuje velké množství přírodnin), můžete poznávačku navrátit do původního stavu aktualizací stránky. Žádné změny nebudou trvale uloženy, dokud nekliknete na tlačítko _Uložit_ v horní části stránky. Nezapomeňte si proto změny, o které nechcete přijít, průběžně ukládat.
