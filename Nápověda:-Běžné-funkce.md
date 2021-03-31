@@ -1,3 +1,10 @@
+## První přihlášení
+Máme radost, že vás naše aplikace zaujala natolik, že jste se do ní zaregistrovali. 
+
+Po registraci nebo prvním přihlášení se nacházíte na hlavní stránce - _Menu_. Na tuto stránku můžete kdykoliv automaticky přejít kliknutím na tlačítko, které se nachází buď na panelu na levé straně stránky, nebo v její hlavičce - záleží na zařízení, které používáte. Kromě tohoto tlačítka zde najdete i tlačítko, které vás přesměruje do sekce _Správa účtu_, a tlačítko, které vás odhlásí.
+
+Pokud jste při registraci nevyplnili e-mailovou adresu, doporučujeme vám tak v sekci _Správa účtu_ dodatečně učinit. Samozřejmě to není nutné, ale v případě, že byste zapomněli svoje heslo, budete ho pomocí e-mailu moci obnovit.
+
 ## Vstup do třídy
 Třída, tedy uskupení uživatelů sdílejících stejnou sadu poznávaček, může mít status _veřejná_, _soukromá_ nebo _uzamčená_. 
 * Každá třída označená jako _veřejná_ je vám automaticky přístupná, vstup do třídy označené jako _soukromá_ nebo _uzamčená_ vám musí umožnit její správce.
@@ -12,6 +19,12 @@ Stránka menu má tři úrovně: _třídy_, _poznávačky_ a _části_.
 
 ## Přidat obrázky
 Pokud se v poznávačce nachází alespoň jedna přírodnina, je vám zpřístupněna funkce přidat do dané poznávačky obrázky. Nejprve si musíte zvolit přírodninu, k níž chcete obrázek přidat. V závorkách za názvem přírodniny můžete vidět, kolik je u dané přírodniny už přidáno obrázků. Po zvolení přírodniny se vám zobrazí textové pole na vložení url adresy zvolené přírodniny. Pro rychlejší nalezení obrázku ho můžete vyhledat kliknutím na jedno ze dvou tlačítek:
-* _Vyhledat na DuckDuckGo_: DuckDuckGo je vyhledávač, který klade důraz na soukromí uživatelů. Při využití tohoto vyhledávače stačí u vybraného obrázku kliknout na možnost Zobrazit soubor a zkopírovat url adresu karty zobrazující samotný obrázek, která se vám otevře.
-* _Vyhledat na Google_: Google je vyhledávač, který sice soukromí uživatelů tolik neřeší, zato jsou jeho vyhledávací algoritmy jednoduše lepší. Při využití tohoto vyhledávače musíte na vybraný obrázek kliknout pravým tlačítkem myši a zvolit možnost Otevřít obrázek na nové kartě. Dále zkopírujete url adresu nově otevřené karty zobrazující samotný obrázek.
+* _Vyhledat na DuckDuckGo_: DuckDuckGo je vyhledávač, který klade důraz na soukromí uživatelů. Při využití tohoto vyhledávače stačí u vybraného obrázku kliknout na možnost _Zobrazit soubor_ a zkopírovat url adresu karty zobrazující samotný obrázek, která se vám otevře.
+* _Vyhledat na Google_: Google je vyhledávač, který sice soukromí uživatelů tolik neřeší, zato jsou jeho vyhledávací algoritmy jednoduše lepší. Při využití tohoto vyhledávače musíte na vybraný obrázek kliknout pravým tlačítkem myši a zvolit možnost _Otevřít obrázek na nové kartě_. Dále zkopírujete url adresu nově otevřené karty zobrazující samotný obrázek.
 Po zadání url adresy a jejím potvrzení se vám zobrazí náhled zvoleného obrázku. Pokud jste s obrázkem spokojeni, kliknutím na tlačítko _Přidat obrázek_ ho uložíte.
+
+## Učit se
+Pokud se v poznávačce nachází alespoň jeden obrázek, je vám zpřístupněna funkce učit se. Při načtení stránky je automaticky vybrána první přírodnina ve zvolené části, můžete ale vybrat jakoukoliv. Po vybrání přírodniny si můžete procházet její obrázky pomocí šipek. Lze používat i klávesy `WASD`: klávesami `W` a `S` měníte zvolenou přírodninu, klávesami `A` a `D` měníte obrázek.
+
+## Vyzkoušet se
+Pokud se v poznávačce nachází alespoň jeden obrázek, je vám zpřístupněna funkce vyzkoušet se. Zde se vám zobrazí obrázek náhodné přírodniny ze zvolené části. Do textového pole následně napíšete název přírodniny a potvrdíte stisknutím tlačítka _Odeslat odpověď_ nebo stisknutím klávesy `Enter`. Odpověď bude uznána jako buď jako správná, správná s překlepem, nebo chybná. Stisknutím tlačítka _Další obrázek_ nebo stisknutím klávesy `Enter` vám bude zobrazen další náhodný obrázek.
