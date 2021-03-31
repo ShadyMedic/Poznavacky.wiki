@@ -17,11 +17,11 @@ Třídu můžete kdykoliv smazat. Nezapomeňte, že tato akce je nevratná.
 Pokud je třída nastavena jako soukromá nebo uzamčená, můžete zde vidět uživatele, kteří se v třídě nacházejí. Každého uživatele kromě sebe můžete ze třídy odstranit.
 
 ## Správa přírodnin
-Na této stránce můžete spravovat všechny přírodniny, které se ve třídě nachází. U každé přírodniny vidíte, kolikrát je použita a kolik je k ní přiřazeno obrázků. Přírodniny můžete přejmenovávat a odebírat.
+Na této stránce můžete spravovat všechny přírodniny, které se ve třídě nachází. U každé přírodniny vidíte, kolikrát je použita a kolik je k ní přiřazeno obrázků. Přírodniny můžete přejmenovávat a odebírat. Nové přírodniny jsou přidávány automaticky při tvorbě nebo úpravě poznávaček. Platí následující:
 * Nahrané obrázky jsou pevně svázány s jednotlivými přírodninami. Odstraněním přírodniny dojde i k odstranění všech obrázků, které k ní byly přidány.
+* K přírodnině použité ve více poznávačkách nebo částech patří stále stejné obrázky
 * Odstraněním přírodniny, která je přiřazená do alespoň jedné poznávačky, ji odeberete i ze všech poznávaček a jejich částí.
 * Přejmenováním přírodniny dojde k aktualizaci názvu ve všech poznávačkách, ve kterých se přírodnina vyskytuje.
-* Nové přírodniny jsou přidávány automaticky při tvorbě nebo úpravě poznávaček.
 
 ## Správa poznávaček
 Na této stránce můžete vidět všechny poznávačky, které se ve třídě nacházejí. U každé vidíte, kolik má částí, a můžete spravovat hlášení, která se jí týkají, upravovat její obsah a nebo ji odstranit.
