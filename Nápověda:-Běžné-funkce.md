@@ -39,4 +39,5 @@ Ve sekci _Správa účtu_ můžete vidět a upravovat informace o vašem účtu.
 * Uhodnuté obrázky: Statistický údaj ukazující, kolik obrázků jste na stránce _Vyzkoušet se_ správně uhádli.
 * Karma: Statistický údaj ukazující, jak jste přispěli k vylepšení aplikace. Karmu můžete získat za upozornění na chyby aplikace nebo za zajímavý návrh nové funkce, přičemž obojí lze zadat do formuláře přístupného po kliknutí na _Nalezli jste problém?_ v zápatí stránky.
 * Status: Váš status, podle něhož máte přístup k některým funkcím. Běžní uživatelé mají status _Member_, správci alespoň jedné třídy mají status _Class owner_ a hlavní vývojáři a zároveň správci webu mají status _Administrator_.
+
 Svůj účet můžete kdykoliv smazat. Nezapomeňte, že tato akce je nevratná.
