@@ -6,4 +6,4 @@ Největší problém, s nímž jsme se při přípravě se na tyto testy potýka
 
 Aplikace Poznávačky se snaží tyto problémy minimalizovat. Na rozdíl od prezentace, kterou tvoří jeden člověk, se zde práce může rozdělit mezi celou třídu, jelikož má každý uživatel možnost přidávat obrázky. Díky tomu je snadné propojit každý organismus s více fotkami, které se pak neopakují stále dokola. Aplikace navíc z databáze nahraných obrázků generuje náhodné testy, a tak se si jednotlivé organismy nepropojujeme podle toho, jak jdou po sobě.
 
-### Pokud vás zajímají konkrétnější informace nebo hledáte nápovědu, přejděte na jednu z dalších stránek uvedených v záložce napravo.
+**Pokud vás zajímají konkrétnější informace nebo hledáte nápovědu, přejděte na jednu z dalších stránek uvedených v záložce napravo.**
