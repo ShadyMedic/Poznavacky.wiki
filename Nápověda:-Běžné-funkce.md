@@ -27,7 +27,8 @@ Stránka menu má tři úrovně: _třídy_, _poznávačky_ a _části_.
 Pokud se v poznávačce nachází alespoň jedna přírodnina, je vám zpřístupněna funkce přidat do dané poznávačky obrázky. Nejprve si musíte zvolit přírodninu, k níž chcete obrázek přidat. V závorkách za názvem přírodniny můžete vidět, kolik je u dané přírodniny už přidáno obrázků. Po zvolení přírodniny se vám zobrazí textové pole na vložení url adresy zvolené přírodniny. Pro rychlejší nalezení obrázku ho můžete vyhledat kliknutím na jedno ze dvou tlačítek:
 
 * _Vyhledat na DuckDuckGo_: DuckDuckGo je vyhledávač, který klade důraz na soukromí uživatelů. Při využití tohoto vyhledávače stačí u vybraného obrázku kliknout na možnost _Zobrazit soubor_ a zkopírovat url adresu karty zobrazující samotný obrázek, která se vám otevře.
-* _Vyhledat na Google_: Google je vyhledávač, který sice soukromí uživatelů tolik neřeší, zato jsou jeho vyhledávací algoritmy jednoduše lepší. Při využití tohoto vyhledávače musíte na vybraný obrázek kliknout pravým tlačítkem myši a zvolit možnost _Otevřít obrázek na nové kartě_. Dále zkopírujete url adresu nově otevřené karty zobrazující samotný obrázek.
+* _Vyhledat na Google_: Google je vyhledávač, který sice soukromí uživatelů tolik neřeší, zato jsou jeho vyhledávací algoritmy jednoduše lepší. Při využití tohoto vyhledávače musíte na vybraný obrázek kliknout pravým tlačítkem myši a zvolit možnost _Otevřít obrázek na nové kartě_. Dále zkopírujete url adresu nově otevřené karty zobrazující samotný obrázek.  
+  **Pozor! URL adresa, kterou vkládáte do textového pole nesmí obsahovat text jako `googleusercontent.com`. V takovém případě přidáváte odkaz na dočasný soubor uložený v cache Google vyhledávače a takový obrázek se velice brzy přestane zobrazovat.**
 
 Po zadání url adresy a jejím potvrzení se vám zobrazí náhled zvoleného obrázku. Pokud jste s obrázkem spokojeni, kliknutím na tlačítko _Přidat obrázek_ ho uložíte.
 
@@ -61,7 +62,7 @@ Ve sekci _Správa účtu_ můžete vidět a upravovat informace o vašem účtu.
 * ID: ID uživatele je jedinečné a neměnné. Každý nově zaregistrovaný uživatel dostane ID s hodnotou o jedna vyšší, než je hodnota posledního přiřazeného ID - podle jeho hodnoty proto můžete poznat, jako kolikátý uživatel jste se zaregistrovali.
 * Jméno: Jméno, pomocí něhož se přihlašujete. Můžete zažádat o jeho změnu.
 * Heslo: Heslo, pomocí něhož se přihlašujete. Lze ho změnit.
-* E-mail: E-mail, na nějž vám v případě zapomenutí hesla budou poslány instrukce k jeho obnově, případně může být využit i pro komunikaci se správci aplikace. Lze ho změnit.
+* E-mail: E-mail, na nějž vám v případě zapomenutí hesla budou poslány instrukce k jeho obnově, případně může být využit i pro komunikaci se správci aplikace. Váš e-mail nikdy nebudeme sdílet s nikým jiným a nebudeme na něj zasílat reklamní materiál netýkající se Poznávaček. Lze ho změnit nebo odebrat.
 * Přidané obrázky: Statistický údaj ukazující, kolik obrázků jste na stránce _Přidat obrázky_ nahráli.
 * Uhodnuté obrázky: Statistický údaj ukazující, kolik přírodnin jste na stránce _Vyzkoušet se_ správně určili.
 * Karma: Statistický údaj ukazující, jak jste přispěli k vylepšení aplikace. Karmu můžete získat za upozornění na chyby aplikace nebo za zajímavý návrh nové funkce, přičemž obojí lze zadat do formuláře přístupného po kliknutí na _Nalezli jste problém?_ v zápatí stránky.
