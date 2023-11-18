@@ -8,9 +8,9 @@ Po vytvoření třídy máš jako její správce přístup na příslušnou str�
 * ID třídy: ID třídy je jedinečné a neměnné. Každá nově vytvořená třída dostane ID s hodnotou o jedna vyšší, než je hodnota posledního přiřazeného ID třídy - podle jeho hodnoty proto můžeš poznat, jako kolikátá byla třída vytvořena.
 * Název třídy: Název, pod jakým je třída viditelná na stránce _Menu_. Můžeš zažádat o jeho změnu.
 * Stav třídy: Třídu můžeš nastavit jako _veřejnou_, _soukromou_ nebo _uzamčenou_. 
-- _Veřejná_ třída bude přístupná všem uživatelům využívajícím aplikaci. Můžeš u ní ještě navíc nastavit status _readonly_ - pak jenom přímo členové třídy budou moci přidávat nové obrázky, ostatní uživatelé budou moci poznávačky v této třídě pouze prohlížet.
-- _Soukromá_ třída bude přístupná uživatelům, kteří se do ní připojí pomocí čtyřmístného číselného kódu, který zvolíš a nasdílíš, komu chceš. 
-- _Uzamčená_ třída bude přístupná pouze uživatelům, kterým pošleš pozvánku.
+  * _Veřejná_ třída bude přístupná všem uživatelům využívajícím aplikaci. Můžeš u ní ještě navíc nastavit status _readonly_ - pak jenom přímo členové třídy budou moci přidávat nové obrázky, ostatní uživatelé budou moci poznávačky v této třídě pouze prohlížet.
+  * _Soukromá_ třída bude přístupná uživatelům, kteří se do ní připojí pomocí čtyřmístného číselného kódu, který zvolíš a nasdílíš, komu chceš. 
+  * _Uzamčená_ třída bude přístupná pouze uživatelům, kterým pošleš pozvánku.
 
 Členy třídy můžeš spravovat kliknutím na tlačítko _Spravovat členy třídy_. U každé třídy můžeš také spravovat v ní se nacházející poznávačky kliknutím na tlačítko _Spravovat poznávačky_ a přírodniny kliknutím na tlačítko _Spravovat přírodniny_.
 
