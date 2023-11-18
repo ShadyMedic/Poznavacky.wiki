@@ -77,4 +77,6 @@ Svůj účet můžeš kdykoliv smazat. Nezapomeň, že tato akce je nevratná.
 
 Napadá tě, jak aplikaci vylepšit, ať už novou funkcí, nebo opravou chyby, kterou jsi nalezl*a? Nebo si nevíš rady a nenašel*a jste odpověď ani po pročtení nápovědy? V zápatí aplikace můžeš kliknout na tlačítko _Nalezl*a jsi problém?_, které tě přesměruje na Google formulář. Můžeš zde nahlásit chybu, navrhnout novou funkci nebo se na cokoliv zeptat.
 
+V záložce [_Issues_](https://github.com/ShadyMedic/Poznavacky/issues) zde na GitHubu můžeš vidět, na čem zrovna pracujeme.
+
 **Budeme opravdu rádi za každý podnět, který povede k vylepšení aplikace!**
