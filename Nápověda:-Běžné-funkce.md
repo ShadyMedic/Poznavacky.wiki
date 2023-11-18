@@ -4,7 +4,7 @@ Máme radost, že tě naše aplikace zaujala natolik, že ses do ní zaregistrov
 
 Po registraci nebo prvním přihlášení se nacházíš na hlavní stránce - _Menu_. Na tuto stránku můžeš kdykoliv automaticky přejít kliknutím na tlačítko s ikonou domečku, které se nachází buď na panelu na levé straně stránky, nebo v jejím záhlaví - záleží na zařízení, které používáš. Kromě tohoto tlačítka zde najdeš i tlačítko, které tě přesměruje do sekce _Správa účtu_, a tlačítko, které tě odhlásí.
 
-Pokud jis při registraci nevyplnil*a e-mailovou adresu, doporučujeme ti tak v sekci _Správa účtu_ dodatečně učinit. Samozřejmě to není nutné, ale v případě, že bys zapomněl*a svoje heslo, budeš ho pomocí e-mailu moci obnovit.
+Pokud jsi při registraci nevyplnil*a e-mailovou adresu, doporučujeme ti tak v sekci _Správa účtu_ dodatečně učinit. Samozřejmě to není nutné, ale v případě, že bys zapomněl*a svoje heslo, budeš ho pomocí e-mailu moci obnovit.
 
 ## Vstup do třídy
 
@@ -29,7 +29,7 @@ Pokud se v poznávačce nachází alespoň jedna přírodnina, je ti zpřístupn
 
 * _Vyhledat na DuckDuckGo_: DuckDuckGo je vyhledávač, který klade důraz na soukromí uživatelů. Při využití tohoto vyhledávače stačí u vybraného obrázku kliknout na možnost _Zobrazit soubor_ a zkopírovat url adresu karty zobrazující samotný obrázek, která se ti otevře.
 * _Vyhledat na Google_: Google je vyhledávač, který sice soukromí uživatelů tolik neřeší, zato jsou jeho vyhledávací algoritmy jednoduše lepší. Při využití tohoto vyhledávače musíš na vybraný obrázek kliknout pravým tlačítkem myši a zvolit možnost _Otevřít obrázek na nové kartě_. Dále zkopíruješ url adresu nově otevřené karty zobrazující samotný obrázek.  
-  **Pozor! URL adresa, kterou vkládáš do textového pole nesmí obsahovat text jako `googleusercontent.com`. V takovém případě přidáváš odkaz na dočasný soubor uložený v cache Google vyhledávače a takový obrázek se velice brzy přestane zobrazovat.**
+  **Pozor! URL adresa, kterou vkládáš do textového pole, nesmí obsahovat text jako `googleusercontent.com`. V takovém případě přidáváš odkaz na dočasný soubor uložený v cache Google vyhledávače a takový obrázek se velice brzy přestane zobrazovat.**
 
 Po zadání url adresy a jejím potvrzení se ti zobrazí náhled zvoleného obrázku. Pokud jsi s obrázkem spokojen*a, kliknutím na tlačítko _Přidat obrázek_ ho uložíš.
 
