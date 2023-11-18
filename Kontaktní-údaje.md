@@ -1,6 +1,6 @@
 ### Kontakt
 **Email:** poznavacky@email.com  
-Prostřednictvím e-mailu budou vaše dotazy vyřízeny nejrychleji. Používejte prosím e-mailovou adresu jako hlavní způsob komunikace.
+Prostřednictvím e-mailu budou tvé dotazy vyřízeny nejrychleji. Používej prosím e-mailovou adresu jako hlavní způsob komunikace.
 
 ### Provozovatel  
 Jan Štěch  
