@@ -11,9 +11,10 @@ Pokud jsi při registraci nevyplnil*a e-mailovou adresu, doporučujeme ti tak v 
 Třída je skupina uživatelů sdílejících stejnou sadu poznávaček. Zakladatel třídy je jejím správcem - může měnit její nastavení a vytvářet poznávačky. Aplikace momentálně neumožňuje tvorbu poznávaček vázaných pouze na účet, ale můžeš si udělat třídu jenom pro sebe. Třída může mít stav _veřejná_, _soukromá_ nebo _uzamčená_. 
 
 * Každá třída označená jako _veřejná_ je automaticky přístupná všem, vstup do třídy označené jako _soukromá_ nebo _uzamčená_ ti musí umožnit její správce. 
-* _Veřejná_ třída může mít dále nastavený status _readonly_. To znamená, že viditelná je pro každého uživatele, ale uživatelé, kteří nejsou přímo jejími členy, ji nemohou nijak upravovat.
 * Pokud je třída, do níž bys rád*a vstoupil*a, nastavena jako _soukromá_, může ti správce poskytnout čtyřmístný číselný kód, jehož zadáním do příslušného pole na stránce Menu se ti třída zpřístupní. 
 * Pokud je třída, do níž bys rád*a vstoupil*a, nastavena jako _uzamčená_, musí tě do ní správce přidat manuálně posláním pozvánky svázané s tvým uživatelským jménem, kterou buď přijmeš, nebo ne. Po týdnu pozvánka automaticky vyprší.
+
+U každé třídy navíc její správce může nastavit staus _read only_. To znamená, že obrázky může přidávat pouze správce sám*sama. Pokud tento status není nastaven, mohou obrázky přidávat všichni členové třídy (v případě veřejné třídy tedy každý přihlášený uživatel).
 
 ## Menu
 
@@ -25,8 +26,9 @@ Stránka menu má tři úrovně: _třídy_, _poznávačky_ a _části_.
 
 ## Přidat obrázky
 
-Pokud se v poznávačce nachází alespoň jedna přírodnina, je ti zpřístupněna funkce přidat do dané poznávačky obrázky (výjimkou je _veřejná_ třída se statusem _readonly_, pokud nejsi jejím členem). Nejprve si musíte zvolit přírodninu, k níž chceš obrázek přidat. V závorkách za názvem přírodniny můžeš vidět, kolik je u dané přírodniny už přidáno obrázků. Po zvolení přírodniny se ti zobrazí textové pole na vložení url adresy zvolené přírodniny. Pro rychlejší nalezení obrázku ho můžeš vyhledat kliknutím na jedno ze dvou tlačítek:
+Pokud se v poznávačce nachází alespoň jedna přírodnina, je ti zpřístupněna funkce přidat do dané poznávačky obrázky (výjimkou je třída se statusem _readonly_). Nejprve si musíš zvolit přírodninu, k níž chceš obrázek přidat. V závorkách za názvem přírodniny můžeš vidět, kolik je u dané přírodniny už přidáno obrázků. Po zvolení přírodniny se ti zobrazí textové pole na vložení url adresy zvolené přírodniny. Pro rychlejší nalezení obrázku ho můžeš vyhledat kliknutím na jedno ze tří tlačítek:
 
+* _Vyhledat na Commons_: Wikimedia Commons je databáze obrázků spadajících pod Wikipedii, jejichž použití není výrazně omezeno autroskými právy. Při využití Commons musíš na vybraný obrázek kliknout pravým tlačítkem myši a zvolit možnost _Otevřít obrázek na nové kartě_. Dále zkopíruješ url adresu nově otevřené karty zobrazující samotný obrázek.  
 * _Vyhledat na DuckDuckGo_: DuckDuckGo je vyhledávač, který klade důraz na soukromí uživatelů. Při využití tohoto vyhledávače stačí u vybraného obrázku kliknout na možnost _Zobrazit soubor_ a zkopírovat url adresu karty zobrazující samotný obrázek, která se ti otevře.
 * _Vyhledat na Google_: Google je vyhledávač, který sice soukromí uživatelů tolik neřeší, zato jsou jeho vyhledávací algoritmy jednoduše lepší. Při využití tohoto vyhledávače musíš na vybraný obrázek kliknout pravým tlačítkem myši a zvolit možnost _Otevřít obrázek na nové kartě_. Dále zkopíruješ url adresu nově otevřené karty zobrazující samotný obrázek.  
   **Pozor! URL adresa, kterou vkládáš do textového pole, nesmí obsahovat text jako `googleusercontent.com`. V takovém případě přidáváš odkaz na dočasný soubor uložený v cache Google vyhledávače a takový obrázek se velice brzy přestane zobrazovat.**
@@ -60,16 +62,16 @@ Hlášení pak čeká na vyřešení správcem třídy, případně správcem sl
 
 ## Správa účtu
 
-Ve sekci _Správa účtu_ můžeš vidět a upravovat informace o vašem účtu.
+Ve sekci _Správa účtu_ můžeš vidět a upravovat informace o svém účtu.
 
 * ID: ID uživatele je jedinečné a neměnné. Každý nově zaregistrovaný uživatel dostane ID s hodnotou o jedna vyšší, než je hodnota posledního přiřazeného ID - podle jeho hodnoty proto můžeš poznat, jako kolikátý uživatel ses zaregistroval*a.
 * Jméno: Jméno, pomocí něhož se přihlašuješ. Můžeš zažádat o jeho změnu.
 * Heslo: Heslo, pomocí něhož se přihlašuješ. Lze ho změnit.
-* E-mail: E-mail, na nějž ti v případě zapomenutí hesla budou poslány instrukce k jeho obnově, případně může být využit i pro komunikaci se správci aplikace. Váš e-mail nikdy nebudeme sdílet s nikým jiným a nebudeme na něj zasílat reklamní materiál netýkající se Poznávaček. Lze ho změnit nebo odebrat.
+* E-mail: E-mail, na nějž ti v případě zapomenutí hesla budou poslány instrukce k jeho obnově, případně může být využit i pro komunikaci se správci aplikace. Tvůj e-mail nikdy nebudeme sdílet s nikým jiným a nebudeme na něj zasílat reklamní materiál netýkající se Poznávaček. Lze ho změnit nebo odebrat.
 * Přidané obrázky: Statistický údaj ukazující, kolik obrázků jsi na stránce _Přidat obrázky_ nahrál*a.
 * Uhodnuté obrázky: Statistický údaj ukazující, kolik přírodnin jsi na stránce _Vyzkoušet se_ správně určil*a.
-* Karma: Statistický údaj ukazující, jak jsi přispěl*a k vylepšení aplikace. Karmu můžeš získat za upozornění na chyby aplikace nebo za zajímavý návrh nové funkce, přičemž obojí lze zadat do formuláře přístupného po kliknutí na _Nalezli jste problém?_ v zápatí stránky.
-* Status: Váš status, podle něhož máš přístup k některým funkcím. Běžní uživatelé mají status _Member_, správci alespoň jedné třídy mají status _Class owner_ a hlavní vývojáři a zároveň správci služby mají status _Administrator_.
+* Karma: Statistický údaj ukazující, jak jsi přispěl*a k vylepšení aplikace. Karmu můžeš získat za upozornění na chyby aplikace nebo za zajímavý návrh nové funkce, přičemž obojí lze zadat do formuláře přístupného po kliknutí na _Nalezl*a jsi problém?_ v zápatí stránky.
+* Status: Tvůj status, podle něhož máš přístup k některým funkcím. Běžní uživatelé mají status _Member_, správci alespoň jedné třídy mají status _Class owner_ a hlavní vývojáři a zároveň správci služby mají status _Administrator_.
 
 Svůj účet můžeš kdykoliv smazat. Nezapomeň, že tato akce je nevratná.
 
