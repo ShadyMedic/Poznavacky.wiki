@@ -4,15 +4,16 @@ Správa třídy je umožněna uživatelům se statusem _Class owner_ neboli spr�
 Pro vytvoření třídy slouží formulář na stránce _Menu_. Do něj stačí napsat pouze požadovaný název třídy a ověřit, že nejsi robot. Třída je vytvořena okamžitě s dočasným názvem, který se změní na ten požadovaný, pokud je schválen správcem služby.
 
 ## Správa třídy
-Po vytvoření třídy máš jako její správce přístup na příslušnou stránku _Správa třídy_. Zde můžeš vidět a upravovat informace o třídě.
+Po vytvoření třídy máš jako její správce přístup na příslušnou stránku _Správa třídy_. Dostaneš se tam kliknutím na tlačítko s ikonou ozubeného kolečka u příslušné třídy v seznamu tříd v _Menu_. Zde můžeš vidět a upravovat informace o třídě.
 * ID třídy: ID třídy je jedinečné a neměnné. Každá nově vytvořená třída dostane ID s hodnotou o jedna vyšší, než je hodnota posledního přiřazeného ID třídy - podle jeho hodnoty proto můžeš poznat, jako kolikátá byla třída vytvořena.
 * Název třídy: Název, pod jakým je třída viditelná na stránce _Menu_. Můžeš zažádat o jeho změnu.
 * Stav třídy: Třídu můžeš nastavit jako _veřejnou_, _soukromou_ nebo _uzamčenou_. 
-  * _Veřejná_ třída bude přístupná všem uživatelům využívajícím aplikaci. Můžeš u ní ještě navíc nastavit status _readonly_ - pak jenom přímo členové třídy budou moci přidávat nové obrázky, ostatní uživatelé budou moci poznávačky v této třídě pouze prohlížet.
+  * _Veřejná_ třída bude přístupná všem uživatelům využívajícím aplikaci.
   * _Soukromá_ třída bude přístupná uživatelům, kteří se do ní připojí pomocí čtyřmístného číselného kódu, který zvolíš a nasdílíš, komu chceš. 
   * _Uzamčená_ třída bude přístupná pouze uživatelům, kterým pošleš pozvánku.
+  * U každé třídy navíc můžeš nastavit status _read only_. Do takové třídy pak budeš moct přidávat obrázky pouze ty jakožto správce. V opačném případě mohou do třídy přidávat obrázky všichni její členové (v případě veřejné třídy tedy všichni přihlášení uživatelé).
 
-Členy třídy můžeš spravovat kliknutím na tlačítko _Spravovat členy třídy_. U každé třídy můžeš také spravovat v ní se nacházející poznávačky kliknutím na tlačítko _Spravovat poznávačky_ a přírodniny kliknutím na tlačítko _Spravovat přírodniny_.
+Členy třídy můžeš spravovat kliknutím na tlačítko _Spravovat členy třídy_. U každé třídy můžeš také spravovat v ní se nacházející poznávačky kliknutím na tlačítko _Spravovat poznávačky_, přírodniny kliknutím na tlačítko _Spravovat přírodniny_ a hlášení kliknutím na tlačítko _Spravovat hlášení_.
 
 Třídu můžeš kdykoliv smazat. Nezapomeň, že tato akce je nevratná.
 
@@ -29,10 +30,10 @@ Platí následující:
 * Přejmenováním přírodniny dojde k aktualizaci názvu ve všech poznávačkách, ve kterých se přírodnina vyskytuje.
 
 ## Správa poznávaček
-Na této stránce můžeš vidět všechny poznávačky, které se ve třídě nacházejí. U každé vidíš, kolik má částí, a můžeš spravovat hlášení, která se jí týkají, upravovat její obsah a nebo ji odstranit.
+Na této stránce můžeš vidět všechny poznávačky, které se ve třídě nacházejí. U každé vidíš, kolik má částí, a můžeš upravovat její obsah nebo ji odstranit.
 
 ## Správa hlášení
-Na této stránce vidíš všechna nahlášení obrázků z dané poznávačky. U každého nahlášení vidíš název přírodniny, k níž nahlášený obrázek patří, URL nahlášeného obrázku, důvod nahlášení a dodatečné informace k němu a počet, kolikrát byl daný obrázek z daného důvodu nahlášen. Správci tříd mohou řešit hlášení z následujících důvodů:
+Na této stránce vidíš všechna hlášení obrázků z poznávaček ve třídě. U každého hlášení vidíš název přírodniny, k níž nahlášený obrázek patří, URL nahlášeného obrázku, důvod nahlášení a dodatečné informace k němu a počet, kolikrát byl daný obrázek z daného důvodu nahlášen. Správci tříd mohou řešit hlášení z následujících důvodů:
 * Obrázek se nezobrazuje správně
 * Obrázek se načítá příliš dlouho
 * Obrázek zobrazuje nesprávnou přírodninu
